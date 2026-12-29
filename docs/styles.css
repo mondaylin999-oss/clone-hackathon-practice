@@ -1,0 +1,101 @@
+:root {
+  --bg: #efe6d6;
+  --ink: #241c14;
+  --muted: #6d5c4b;
+  --paper: #fffaf1;
+  --line: #d7c7b0;
+  --rail: #2b241c;
+  --accent: #9a3412;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: "Palatino Linotype", Palatino, serif;
+  background: var(--bg);
+  color: var(--ink);
+}
+.banner {
+  background: #7a1f1f;
+  color: white;
+  text-align: center;
+  padding: 10px 16px;
+  font-family: "Segoe UI", sans-serif;
+  font-weight: 700;
+}
+.shell {
+  display: grid;
+  grid-template-columns: 240px 280px 1fr;
+  min-height: calc(100vh - 42px);
+}
+aside {
+  background: var(--rail);
+  color: #f6efe4;
+  padding: 20px;
+}
+.brand { font-size: 28px; margin: 0 0 8px; }
+.hint { color: #cbbba6; }
+.muted { color: #6d5c4b; }
+aside .muted { color: #cbbba6; }
+.drawer-btn, button, input, textarea {
+  font: inherit;
+}
+.drawer-btn {
+  display: block;
+  width: 100%;
+  text-align: left;
+  background: transparent;
+  color: inherit;
+  border: 1px solid #4a4036;
+  border-radius: 10px;
+  padding: 10px;
+  margin: 8px 0;
+  cursor: pointer;
+}
+.drawer-btn.active { border-color: #f0b429; }
+.list-pane, .editor-pane { padding: 20px; }
+.list-pane { border-right: 1px solid var(--line); background: #f7f0e4; }
+input, textarea {
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 10px;
+  background: var(--paper);
+}
+.card-btn {
+  display: block;
+  width: 100%;
+  text-align: left;
+  background: var(--paper);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 12px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+.card-btn strong { color: var(--ink); }
+.card-btn .muted { color: #6d5c4b; }
+.card-btn.active { outline: 2px solid var(--accent); }
+button {
+  border: 0;
+  border-radius: 10px;
+  padding: 10px 12px;
+  background: var(--accent);
+  color: white;
+  cursor: pointer;
+  margin-top: 8px;
+}
+#reset-btn { background: transparent; color: #f6efe4; border: 1px solid #4a4036; width: 100%; }
+aside a { color: #f0b429; display: inline-block; margin-top: 12px; }
+.empty {
+  border: 1px dashed var(--line);
+  border-radius: 12px;
+  padding: 24px;
+  color: var(--muted);
+  background: var(--paper);
+}
+.row { display: flex; gap: 8px; }
+@media (max-width: 900px) {
+  .shell { display: block; }
+}

@@ -1,0 +1,44 @@
+{
+  "appName": "Cardwell",
+  "drawers": [
+    { "id": "kitchen", "name": "Kitchen" },
+    { "id": "errands", "name": "Errands" }
+  ],
+  "cards": [
+    {
+      "id": "card-1",
+      "drawerId": "kitchen",
+      "title": "Rice for Thursday",
+      "body": "Soak 2 cups in the evening. Use the steel pot, not the thin one.",
+      "updatedAt": "2026-12-20T09:00:00.000Z"
+    },
+    {
+      "id": "card-2",
+      "drawerId": "kitchen",
+      "title": "Spice tin map",
+      "body": "Top row: cumin, mustard, chilli. Bottom row: turmeric, pepper, salt.",
+      "updatedAt": "2026-12-21T11:30:00.000Z"
+    },
+    {
+      "id": "card-3",
+      "drawerId": "kitchen",
+      "title": "Broken hinge",
+      "body": "Left cupboard door drops. Buy two 35 mm hinges this weekend.",
+      "updatedAt": "2026-12-22T18:10:00.000Z"
+    },
+    {
+      "id": "card-4",
+      "drawerId": "errands",
+      "title": "Library return",
+      "body": "Two picture books due Friday. Put them by the door on Thursday night.",
+      "updatedAt": "2026-12-23T08:00:00.000Z"
+    },
+    {
+      "id": "card-5",
+      "drawerId": "errands",
+      "title": "Tailor pickup",
+      "body": "Blue shirt ready after 5 pm. Ticket is in the left drawer.",
+      "updatedAt": "2026-12-24T16:45:00.000Z"
+    }
+  ]
+}

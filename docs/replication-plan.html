@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Clone Hackathon replication plan — practice</title>
+    <style>
+      body { font-family: Georgia, serif; max-width: 760px; margin: 40px auto; line-height: 1.5; color: #1d1a16; }
+      h1, h2 { font-family: "Segoe UI", sans-serif; }
+      .banner { background: #7a1f1f; color: white; padding: 10px 12px; font-family: "Segoe UI", sans-serif; font-weight: 700; }
+      table { border-collapse: collapse; width: 100%; }
+      th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+    </style>
+  </head>
+  <body>
+    <p class="banner">PRACTICE BUILD, NOT A SUBMISSION</p>
+    <h1>Clone Hackathon replication plan</h1>
+    <p>Prepared for Monday Lin Paing Kee. Local planning document only. Do not submit this plan from this packaging step.</p>
+    <h2>Why this document exists</h2>
+    <p>Clone Hackathon Round 1 asks for an architectural replication plan and tech stack breakdown. Round 1 deadline: 30 December 2026. The actual product to clone is sealed until kickoff on 3 January 2027. This plan describes the method. The zip includes a practice replica of Cardwell, an original sample interface invented for rehearsal.</p>
+    <h2>Clean-room rules this plan follows</h2>
+    <ul>
+      <li>No scraping, curl/wget/HTTrack mirrors, or bundle rips</li>
+      <li>No copying of compiled target CSS or JS</li>
+      <li>Observe the revealed product as a user: screens, flows, empty states, keyboard paths</li>
+      <li>Rebuild from those observations in a fresh repository</li>
+      <li>Disclose AI coding assistants and understand every line shipped</li>
+    </ul>
+    <h2>Round 1 architecture, before the product is named</h2>
+    <table>
+      <thead><tr><th>Layer</th><th>Practice choice</th><th>Why</th></tr></thead>
+      <tbody>
+        <tr><td>UI</td><td>HTML, CSS, browser JavaScript</td><td>Fast to restyle once the real layout is known</td></tr>
+        <tr><td>App server</td><td>Node.js standard library</td><td>Local run with no paid key</td></tr>
+        <tr><td>Persistence</td><td>JSON file on disk</td><td>Proves reload survival</td></tr>
+        <tr><td>Assets</td><td>Original drawings and system fonts</td><td>Avoids trademarked icons and ripped images</td></tr>
+      </tbody>
+    </table>
+    <h2>Observation checklist for 3 January 2027</h2>
+    <ol>
+      <li>Window chrome, spacing, type scale, and colour tokens</li>
+      <li>Primary navigation and default landing state</li>
+      <li>Create, read, update, delete, and search flows</li>
+      <li>Keyboard shortcuts and focus order</li>
+      <li>Empty, loading, error, and permission states</li>
+      <li>What persists after reload</li>
+      <li>Edge cases: long titles, zero results, duplicate names, slow clicks</li>
+    </ol>
+    <h2>72-hour build order after kickoff</h2>
+    <ol>
+      <li>Hour 0–4: screenshot inventory and token sheet from observation only</li>
+      <li>Hour 4–12: static layout of the main window</li>
+      <li>Hour 12–28: primary workflow with local data</li>
+      <li>Hour 28–40: persistence, keyboard shortcuts, empty and error states</li>
+      <li>Hour 40–56: remaining screens and edge cases</li>
+      <li>Hour 56–68: README, AI disclosure, walkthrough script</li>
+      <li>Hour 68–72: live deploy and 60-second video</li>
+    </ol>
+    <h2>Practice replica in this zip</h2>
+    <p>Cardwell is original. It is a two-drawer index-card desk with seeded cards, search, create and edit, keyboard shortcuts, an empty search state, and JSON persistence. It is not the Round 2 replica.</p>
+    <h2>AI disclosure for this practice kit</h2>
+    <p>This practice kit was written with Cursor / Grok assistance. Every file in the zip is intended to be readable and runnable without a paid API.</p>
+    <h2>What not to do</h2>
+    <ul>
+      <li>Do not submit this zip, this plan, or Cardwell as the Clone Hackathon entry</li>
+      <li>Do not register, pay, or publish from this packaging task</li>
+      <li>Do not clone a branded commercial product in this practice build</li>
+    </ul>
+  </body>
+</html>

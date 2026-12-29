@@ -1,0 +1,13 @@
+{
+  "name": "clone-hackathon-practice-replica",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PRACTICE BUILD, NOT A SUBMISSION. Clean-room practice replica of an original sample interface for Clone Hackathon.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

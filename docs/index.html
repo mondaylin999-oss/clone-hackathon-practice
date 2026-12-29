@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cardwell · PRACTICE BUILD</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="banner">PRACTICE BUILD, NOT A SUBMISSION · Clone Hackathon · product revealed at kickoff 3 Jan 2027 · Cardwell is an original sample interface</div>
+    <div class="shell">
+      <aside>
+        <p class="brand">Cardwell</p>
+        <p class="muted">Original practice desk. Not a commercial clone.</p>
+        <nav id="drawer-nav"></nav>
+        <p class="hint">Shortcuts: <kbd>n</kbd> new · <kbd>/</kbd> search · <kbd>Esc</kbd> clear · <kbd>Ctrl/Cmd+S</kbd> save</p>
+        <button type="button" id="reset-btn">Reset demo data</button>
+        <a href="./replication-plan.md">Replication plan</a>
+      </aside>
+      <section class="list-pane">
+        <input id="search" type="search" placeholder="Search cards" />
+        <button type="button" id="new-btn">New card</button>
+        <div id="card-list"></div>
+      </section>
+      <section class="editor-pane" id="editor-pane"></section>
+    </div>
+    <script src="./static-api.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>
