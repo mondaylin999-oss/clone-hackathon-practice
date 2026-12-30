@@ -4,22 +4,51 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Cardwell · PRACTICE BUILD</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
-    <div class="banner">PRACTICE BUILD, NOT A SUBMISSION · Clone Hackathon · product revealed at kickoff 3 Jan 2027 · Cardwell is an original sample interface</div>
+    <div class="banner" role="status">
+      <span class="banner-mark">PRACTICE BUILD, NOT A SUBMISSION</span>
+      <span class="banner-copy">Clone Hackathon · product revealed at kickoff 3 Jan 2027 · Cardwell is an original sample interface</span>
+    </div>
+    <header class="app-bar">
+      <div class="app-bar-brand">
+        <span class="logo-mark" aria-hidden="true">Cw</span>
+        <div>
+          <p class="brand">Cardwell</p>
+          <p class="brand-sub">Original practice desk · demo mode</p>
+        </div>
+      </div>
+      <p class="app-bar-note">Index-card rehearsal for layout, search, and persistence</p>
+    </header>
     <div class="shell">
       <aside>
-        <p class="brand">Cardwell</p>
-        <p class="muted">Original practice desk. Not a commercial clone.</p>
+        <p class="muted">Not a commercial clone. Rehearse the desk, then reset when you are done.</p>
+        <p class="nav-label">Drawers</p>
         <nav id="drawer-nav"></nav>
-        <p class="hint">Shortcuts: <kbd>n</kbd> new · <kbd>/</kbd> search · <kbd>Esc</kbd> clear · <kbd>Ctrl/Cmd+S</kbd> save</p>
-        <button type="button" id="reset-btn">Reset demo data</button>
-        <a href="./replication-plan.md">Replication plan</a>
+        <div class="aside-foot">
+          <p class="hint">
+            <span>Shortcuts:</span>
+            <span><kbd>n</kbd> new</span>
+            <span><kbd>/</kbd> search</span>
+            <span><kbd>Esc</kbd> clear</span>
+            <span><kbd>Ctrl/Cmd+S</kbd> save</span>
+          </p>
+          <button type="button" id="reset-btn">Reset demo data</button>
+          <a href="./replication-plan.md">Replication plan</a>
+        </div>
       </aside>
       <section class="list-pane">
-        <input id="search" type="search" placeholder="Search cards" />
-        <button type="button" id="new-btn">New card</button>
+        <div class="list-toolbar">
+          <label class="search-field">
+            <span class="sr-only">Search cards</span>
+            <input id="search" type="search" placeholder="Search cards" />
+          </label>
+          <button type="button" id="new-btn">New card</button>
+        </div>
         <div id="card-list"></div>
       </section>
       <section class="editor-pane" id="editor-pane"></section>

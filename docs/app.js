@@ -25,11 +25,20 @@ function selectedCard() {
   return view.data.cards.find((card) => card.id === view.cardId) || null;
 }
 
+function formatSavedAt(value) {
+  const date = new Date(value);
+  if (Number.isNaN(date.getTime())) return value;
+  return date.toLocaleString(undefined, {
+    dateStyle: 'medium',
+    timeStyle: 'short',
+  });
+}
+
 function renderDrawers() {
   document.getElementById('drawer-nav').innerHTML = view.data.drawers.map((drawer) => {
     const active = drawer.id === view.drawerId ? ' active' : '';
     const count = view.data.cards.filter((card) => card.drawerId === drawer.id).length;
-    return '<button class="drawer-btn' + active + '" data-id="' + drawer.id + '">' + drawer.name + ' · ' + count + '</button>';
+    return '<button class="drawer-btn' + active + '" data-id="' + drawer.id + '"><span class="drawer-name">' + escapeHtml(drawer.name) + '</span><span class="drawer-count">' + count + '</span></button>';
   }).join('');
 }
 
@@ -52,7 +61,7 @@ function renderList() {
   document.getElementById('card-list').innerHTML = cards.map((card) => {
     const active = card.id === view.cardId ? ' active' : '';
     const preview = card.body.length > 72 ? card.body.slice(0, 72) + '…' : card.body;
-    return '<button class="card-btn' + active + '" data-id="' + card.id + '"><strong>' + escapeHtml(card.title) + '</strong><div class="muted">' + escapeHtml(preview) + '</div></button>';
+    return '<button class="card-btn' + active + '" data-id="' + card.id + '"><span class="card-kicker">Index card</span><strong>' + escapeHtml(card.title) + '</strong><span class="muted">' + escapeHtml(preview) + '</span></button>';
   }).join('');
 }
 
@@ -65,11 +74,12 @@ function renderEditor() {
     return;
   }
   pane.innerHTML =
-    '<form id="edit-form">' +
-    '<input name="title" value="' + escapeHtml(card.title) + '" />' +
-    '<textarea name="body" rows="12">' + escapeHtml(card.body) + '</textarea>' +
+    '<form id="edit-form" class="editor-card">' +
+    '<p class="editor-kicker">Editing card</p>' +
+    '<label class="field"><span>Title</span><input name="title" value="' + escapeHtml(card.title) + '" /></label>' +
+    '<label class="field"><span>Notes</span><textarea name="body" rows="12">' + escapeHtml(card.body) + '</textarea></label>' +
     '<div class="row"><button type="submit">Save card</button><button type="button" id="delete-btn">Delete card</button></div>' +
-    '<p class="muted">Last saved ' + card.updatedAt + '</p>' +
+    '<p class="saved-at">Last saved ' + escapeHtml(formatSavedAt(card.updatedAt)) + '</p>' +
     '</form>';
 }
 
